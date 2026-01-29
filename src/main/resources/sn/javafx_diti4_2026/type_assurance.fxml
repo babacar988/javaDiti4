@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+<?import javafx.geometry.Insets?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0"
+            xmlns="http://javafx.com/javafx/19"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="sn.javafx_diti4_2026.TypeAssuranceController">
+
+    <children>
+        <!-- Barre d'outils en haut -->
+        <HBox layoutX="0" layoutY="0" prefWidth="600" prefHeight="40"
+              style="-fx-background-color: #f0f0f0; -fx-padding: 5;">
+            <children>
+                <Text text="Type Assurance" style="-fx-font-size: 18;">
+                    <font>
+                        <Font size="18"/>
+                    </font>
+                </Text>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button fx:id="retourbtn" text="Retour"
+                        onAction="#goBack" prefWidth="80"/>
+            </children>
+        </HBox>
+
+        <!-- Contenu principal -->
+        <VBox layoutX="20" layoutY="50" spacing="15">
+            <HBox spacing="10">
+                <Label text="Libellé"/>
+                <TextField fx:id="libelleField" prefWidth="200"/>
+            </HBox>
+
+            <HBox spacing="10">
+                <Button text="Ajouter" onAction="#addType"/>
+                <Button text="Modifier" onAction="#editType"/>
+                <Button text="Supprimer" onAction="#deleteType"
+                        style="-fx-background-color: #ffcccc;"/>
+            </HBox>
+        </VBox>
+
+        <TableView fx:id="typeTable" layoutX="20" layoutY="150"
+                   prefWidth="560" prefHeight="200">
+
+            <columns>
+                <TableColumn fx:id="idCol" text="ID" prefWidth="100"/>
+                <TableColumn fx:id="libelleCol" text="Libellé"
+                             prefWidth="440"/>
+            </columns>
+
+        </TableView>
+
+    </children>
+</AnchorPane>

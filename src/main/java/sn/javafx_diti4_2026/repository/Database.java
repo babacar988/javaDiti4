@@ -7,7 +7,7 @@ public class Database {
 
     private final String server= "localhost";
     private final String username = "postgres";
-    private final String password = "passer";
+    private final String password = "Nabou988";
     private final String bd = "gestion_diti4_2026";
     private final String url = ""
             + "jdbc:postgresql://"+server+":5432/"+bd;

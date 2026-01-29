@@ -1,9 +1,18 @@
 package sn.javafx_diti4_2026.Entity;
 
+import lombok.Data;
+
+import javax.persistence.*;
+
+@Entity
+@Data
 public  class  Assurance {
 
     //Attribtus
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     protected int id;
+    @Column(unique=true,name = "number")
     protected String numero;
     protected String nomClient;
     protected double montant;
@@ -23,7 +32,7 @@ public  class  Assurance {
 
     private String genererNumeroContrat(){
         compteur++;
-        return String.format("ASS%04d", compteur);
+        return String.format("ASS%04d",compteur);
     }
 
 
